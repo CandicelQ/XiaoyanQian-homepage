@@ -49,7 +49,7 @@ permalink: /zh-hant/portfolio/
 ### 面向病人的醫療數字孿生：構建系統，也構建它的治理 {#patient-facing-medical-digital-twin-building-the-system-and-its-governance}
 <p class="badge badge-project">項目衍生 · 系統構建 + 部署前治理設計</p>
 
-這是我的主要項目。在 HKU-Avnet Joint AI Laboratory（港大與安富利的聯合 AI 實驗室），我同時主導一個面向病人的醫療數字孿生的工程開發，以及在它部署之前必須先到位的治理框架。系統還在孵化階段，而這恰恰是治理工作最要緊的時候。在同一個系統上身兼兩職，正是要點所在：我治理我所構建的東西。
+這是我的主要項目。在 Emerging Microelectronics and Ubiquitous Systems Lab（EMUS Lab，安富利與香港大學共同成立的創新研究中心），我同時主導一個面向病人的醫療數字孿生的工程開發，以及在它部署之前必須先到位的治理框架。系統還在孵化階段，而這恰恰是治理工作最要緊的時候。在同一個系統上身兼兩職，正是要點所在：我治理我所構建的東西。
 
 **我構建甚麼**
 

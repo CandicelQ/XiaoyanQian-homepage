@@ -18,7 +18,7 @@ permalink: /twin/
 
 <p class="badge badge-scenario">Illustrative interaction study · synthetic scenario · not a deployed system</p>
 
-<p class="byline">By <a href="{{ '/about/' | relative_url }}">Xiaoyan (Candice) Qian</a>, HKU-Avnet Joint AI Laboratory · first published 16 September 2026, updated 22 October 2026</p>
+<p class="byline">By <a href="{{ '/about/' | relative_url }}">Xiaoyan (Candice) Qian</a>, Emerging Microelectronics and Ubiquitous Systems Lab (EMUS Lab) · first published 16 September 2026, updated 22 October 2026</p>
 
 <p class="cta-row">
   <a href="#film">Watch the film</a> <span class="muted">(9 min 40 s)</span> ·
@@ -51,7 +51,7 @@ It does not decide anything. It explains what it can see, refuses what belongs t
 </video>
 
 <p class="muted" style="max-width:900px">
-9 min 40 s, with sound and with subtitles in English and Chinese. Shown at the opening of the HKU-Avnet Joint AI Laboratory on 17 September 2026. Select a chapter to play from that point.
+9 min 40 s, with sound and with subtitles in English and Chinese. Shown at the opening of the EMUS Lab on 17 September 2026. Select a chapter to play from that point.
 </p>
 
 <ol class="chapters">
@@ -147,7 +147,7 @@ The full argument is in the note [**Most of the time it is right, and that is th
 <div class="author-card">
   <img src="{{ '/assets/img/portrait-144.jpg' | relative_url }}" width="139" height="144" alt="Portrait of Xiaoyan (Candice) Qian">
   <div>
-    <p>I am Xiaoyan (Candice) Qian. I build patient-facing medical AI and the governance it needs, on the same system. I conceived <em>Day Eleven</em>, wrote its clinical scenario, designed the twin's governance architecture, and am building its Phase 1 prototype. I hold an AI PhD from HKU, with first-author papers on 3D perception in the <em>International Journal of Computer Vision</em> and at AAAI, and I am R&amp;D Manager and Functional Lab Lead at the HKU-Avnet Joint AI Laboratory.</p>
+    <p>I am Xiaoyan (Candice) Qian. I build patient-facing medical AI and the governance it needs, on the same system. I conceived <em>Day Eleven</em>, wrote its clinical scenario, designed the twin's governance architecture, and am building its Phase 1 prototype. I hold an AI PhD from HKU, with first-author papers on 3D perception in the <em>International Journal of Computer Vision</em> and at AAAI, and I am R&amp;D Manager and Functional Lab Lead at the EMUS Lab.</p>
     <p class="author-links"><a href="{{ '/about/' | relative_url }}">About me</a> · <a href="{{ '/writing/' | relative_url }}">Research &amp; Writing</a> · <a href="https://www.linkedin.com/in/xiaoyan-qian-b2256b88/">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=XNdT5EMAAAAJ">Google Scholar</a></p>
   </div>
 </div>
@@ -163,7 +163,7 @@ This was made to be argued with while the design can still change. Email is the 
 
 <p class="muted">
 <strong>For press.</strong> Two stills at 3840 × 1632 pixels are free to reproduce with the credit
-<em>Day Eleven, Xiaoyan (Candice) Qian, Medical Digital Twin Initiative, HKU-Avnet Joint AI Laboratory</em>:
+<em>Day Eleven, Xiaoyan (Candice) Qian, Medical Digital Twin Initiative, EMUS Lab</em>:
 <a href="{{ '/assets/press/day-eleven-still-01-governed-vs-ungoverned.jpg' | relative_url }}">1 · governed and ungoverned, side by side</a> ·
 <a href="{{ '/assets/press/day-eleven-still-02-permission-strip.jpg' | relative_url }}">2 · the permission strip</a>.
 Both stills carry the synthetic-scenario and prototype notices within the image; please keep them visible.

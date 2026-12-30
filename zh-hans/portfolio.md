@@ -49,7 +49,7 @@ permalink: /zh-hans/portfolio/
 ### 面向病人的医疗数字孪生：构建系统，也构建它的治理 {#patient-facing-medical-digital-twin-building-the-system-and-its-governance}
 <p class="badge badge-project">项目衍生 · 系统构建 + 部署前治理设计</p>
 
-这是我的主要项目。在 HKU-Avnet Joint AI Laboratory（港大与安富利的联合 AI 实验室），我同时主导一个面向病人的医疗数字孪生的工程开发，以及在它部署之前必须先到位的治理框架。系统还在孵化阶段，而这恰恰是治理工作最要紧的时候。在同一个系统上身兼两职，正是要点所在：我治理我所构建的东西。
+这是我的主要项目。在 Emerging Microelectronics and Ubiquitous Systems Lab（EMUS Lab，安富利与香港大学共同成立的创新研究中心），我同时主导一个面向病人的医疗数字孪生的工程开发，以及在它部署之前必须先到位的治理框架。系统还在孵化阶段，而这恰恰是治理工作最要紧的时候。在同一个系统上身兼两职，正是要点所在：我治理我所构建的东西。
 
 **我构建什么**
 

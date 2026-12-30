@@ -15,7 +15,7 @@ description: "关于 Xiaoyan (Candice) Qian：从 AI 研究走进高风险 AI �
 
 ## 简短版 {#the-short-version}
 
-我构建 AI 原型，并把它们转化为医院、监管机构和法务团队各自能据以行动的治理，面向高风险的医疗与监管场景。我是香港大学 AI 博士，在 HKU-Avnet Joint AI Laboratory 任研发经理兼功能实验室负责人，主导一个面向病人的医疗数字孪生的开发与治理，涵盖模型设计、多方协调、部署规划、临床风险考量和负责任 AI 文档。
+我构建 AI 原型，并把它们转化为医院、监管机构和法务团队各自能据以行动的治理，面向高风险的医疗与监管场景。我是香港大学 AI 博士，在 Emerging Microelectronics and Ubiquitous Systems Lab（EMUS Lab） 任研发经理兼功能实验室负责人，主导一个面向病人的医疗数字孪生的开发与治理，涵盖模型设计、多方协调、部署规划、临床风险考量和负责任 AI 文档。
 
 对面向病人的医疗 AI，我构建的证据，我称之为 behavioural assurance（行为保证）：证明系统是否守在声明的边界之内、是否正确地拒答和升级，以及事后能否重放和审计。
 

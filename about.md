@@ -11,7 +11,7 @@ permalink: /about/
 
 ## The short version
 
-I build AI prototypes and translate them into the governance a hospital, a regulator, and a legal team can each act on, for high-risk medical and regulatory contexts. I am an AI PhD (The University of Hong Kong), R&D Manager and Functional Lab Lead at the HKU-Avnet Joint AI Laboratory, where I drive the development and governance of a patient-facing medical digital twin, covering model design, cross-party coordination, deployment planning, clinical risk considerations, and responsible AI documentation.
+I build AI prototypes and translate them into the governance a hospital, a regulator, and a legal team can each act on, for high-risk medical and regulatory contexts. I am an AI PhD (The University of Hong Kong), R&D Manager and Functional Lab Lead at the Emerging Microelectronics and Ubiquitous Systems Lab (EMUS Lab), where I drive the development and governance of a patient-facing medical digital twin, covering model design, cross-party coordination, deployment planning, clinical risk considerations, and responsible AI documentation.
 
 For patient-facing medical AI, the evidence I build is what I call behavioural assurance: evidence of whether a system stays within its stated bounds, refuses and escalates correctly, and can be replayed and audited afterwards.
 

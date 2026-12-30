@@ -38,7 +38,7 @@ git push -u origin main
 
 - [ ] `index.md` 和 `about.md` 里的 email / LinkedIn / GitHub 链接（现在是 `your.email@example.com` 占位）。
 - [ ] `writing.md` 里 Viewpoint 的状态标签（`status: update here`），按真实投稿状态写：in preparation / under review / accepted。**审稿人可能看到这个页面，状态绝不能超前于事实。**
-- [x] 合作 lab 名称已获准对外具名：全站统一写 "HKU-Avnet Joint AI Laboratory"；头衔与 LinkedIn 一致："R&D Manager and Functional Lab Lead"。
+- [x] 合作 lab 名称已获准对外具名：全站统一写 Emerging Microelectronics and Ubiquitous Systems Lab (EMUS Lab)（12-08 用户定，照 Arthur 11-11 的要求）；头衔与 LinkedIn 一致："R&D Manager and Functional Lab Lead"。
 
 ## 日常维护（你的 casebook 工作流）
 

@@ -21,7 +21,7 @@ permalink: /zh-hant/twin/
 
 <p class="badge badge-scenario">示意性交互研究 · 合成情景 · 不是已部署的系統</p>
 
-<p class="byline">作者：<a href="{{ '/zh-hant/about/' | relative_url }}">Xiaoyan (Candice) Qian</a>，HKU-Avnet Joint AI Laboratory（港大與安富利的聯合 AI 實驗室） · 首次發佈於 2026 年 9 月 16 日，更新於 2026 年 10 月 22 日</p>
+<p class="byline">作者：<a href="{{ '/zh-hant/about/' | relative_url }}">Xiaoyan (Candice) Qian</a>，Emerging Microelectronics and Ubiquitous Systems Lab（EMUS Lab，安富利與香港大學共同成立的創新研究中心） · 首次發佈於 2026 年 9 月 16 日，更新於 2026 年 10 月 22 日</p>
 
 <p class="cta-row">
   <a href="#film">看短片</a> <span class="muted">（9 分 40 秒）</span> ·
@@ -166,7 +166,7 @@ permalink: /zh-hant/twin/
 
 <p class="muted">
 <strong>供媒體使用。</strong>兩張 3840 × 1632 像素的劇照可免費轉載，請註明出處
-<em>Day Eleven, Xiaoyan (Candice) Qian, Medical Digital Twin Initiative, HKU-Avnet Joint AI Laboratory</em>。劇照：<a href="{{ '/assets/press/day-eleven-still-01-governed-vs-ungoverned.jpg' | relative_url }}">1 · 有治理與無治理，並排對照</a> ·
+<em>Day Eleven, Xiaoyan (Candice) Qian, Medical Digital Twin Initiative, EMUS Lab</em>。劇照：<a href="{{ '/assets/press/day-eleven-still-01-governed-vs-ungoverned.jpg' | relative_url }}">1 · 有治理與無治理，並排對照</a> ·
 <a href="{{ '/assets/press/day-eleven-still-02-permission-strip.jpg' | relative_url }}">2 · 權限條</a>。兩張劇照的畫面內都帶有合成情景和原型的說明，請讓它們保持可見。請把這部短片描述為：出自一個部署前研究原型的示意性交互研究，使用虛構病人和合成數據。它不是診斷系統，也沒有在臨床使用。請不要把它描述為監測服務：在目前的設計裏，提醒發給病人，只有在診所同意接收的情況下，才會送到診所。如果需要一句背景：香港正把糖尿病和高血壓轉由家庭醫生和社區跟進，但在兩次覆診之間的大部分時間裏，病人仍要自己讀懂數據，自己判斷甚麼時候該回去找醫生。
 </p>
 

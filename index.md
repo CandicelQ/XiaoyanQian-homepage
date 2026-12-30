@@ -18,8 +18,8 @@ title: Home
     <a href="https://www.linkedin.com/in/xiaoyan-qian-b2256b88/">LinkedIn</a>
     <a href="https://orcid.org/0000-0003-4426-0667">ORCID</a>
   </p>
-  <p class="credential">AI PhD, The University of Hong Kong &middot; R&amp;D Manager and Functional Lab Lead, HKU-Avnet Joint AI Laboratory</p>
-  <!-- <p class="proof-row"><span>AI PhD (HKU)</span><span>R&amp;D Manager, HKU-Avnet Joint AI Lab</span><span>Medical Digital Twin</span></p> -->
+  <p class="credential">AI PhD, The University of Hong Kong &middot; R&amp;D Manager and Functional Lab Lead, Emerging Microelectronics and Ubiquitous Systems Lab (EMUS Lab)</p>
+  <!-- <p class="proof-row"><span>AI PhD (HKU)</span><span>R&amp;D Manager, EMUS Lab</span><span>Medical Digital Twin</span></p> -->
   <p class="lede">
     In any high-stakes AI system, the deciding questions come after the model works:
     who is accountable, what the people affected are owed, who can override it. I work
@@ -49,7 +49,7 @@ title: Home
 
 ## Who I am
 
-I came to governance from the builder's side: at the HKU-Avnet Joint AI Laboratory I build a patient-facing medical digital twin, and govern what it may claim and who answers for it. The evidence I build for it is what I call behavioural assurance: evidence of whether the system stays within its stated bounds, refuses and escalates correctly, and can be replayed afterwards. <a href="{{ '/about/' | relative_url }}">More about my path →</a>
+I came to governance from the builder's side: at the EMUS Lab I build a patient-facing medical digital twin, and govern what it may claim and who answers for it. The evidence I build for it is what I call behavioural assurance: evidence of whether the system stays within its stated bounds, refuses and escalates correctly, and can be replayed afterwards. <a href="{{ '/about/' | relative_url }}">More about my path →</a>
 
 ## Start here
 

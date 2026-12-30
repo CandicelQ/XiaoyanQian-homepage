@@ -19,7 +19,7 @@ It is a different instrument from a validation report. A validation report state
 
 Every row therefore separates two things that are usually collapsed: the evidence a claim **cites**, and what that evidence **supports**. The gap between them is the governed object.
 
-This artifact is drawn from the governance pack of the patient-facing cardiometabolic digital twin I am building at the HKU-Avnet Joint AI Laboratory. It is sanitized, and it is pre-deployment in a specific sense worth stating plainly: **the claims below are the claims the project intends to make, not claims it currently makes.** Several rows record that the evidence required does not yet exist. That is the register working, not the register failing.
+This artifact is drawn from the governance pack of the patient-facing cardiometabolic digital twin I am building at the Emerging Microelectronics and Ubiquitous Systems Lab (EMUS Lab). It is sanitized, and it is pre-deployment in a specific sense worth stating plainly: **the claims below are the claims the project intends to make, not claims it currently makes.** Several rows record that the evidence required does not yet exist. That is the register working, not the register failing.
 
 ## Why I built this (builder's perspective)
 

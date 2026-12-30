@@ -23,8 +23,8 @@ description: "Xiaoyan (Candice) Qian：高風險 AI 治理與 AI 系統構建。
     <a href="https://www.linkedin.com/in/xiaoyan-qian-b2256b88/">LinkedIn</a>
     <a href="https://orcid.org/0000-0003-4426-0667">ORCID</a>
   </p>
-  <p class="credential">香港大學 AI 博士 &middot; HKU-Avnet Joint AI Laboratory（港大與安富利的聯合 AI 實驗室）研發經理兼功能實驗室負責人</p>
-  <!-- <p class="proof-row"><span>AI PhD (HKU)</span><span>R&amp;D Manager, HKU-Avnet Joint AI Lab</span><span>Medical Digital Twin</span></p> -->
+  <p class="credential">香港大學 AI 博士 &middot; Emerging Microelectronics and Ubiquitous Systems Lab（EMUS Lab，安富利與香港大學共同成立的創新研究中心）研發經理兼功能實驗室負責人</p>
+  <!-- <p class="proof-row"><span>AI PhD (HKU)</span><span>R&amp;D Manager, EMUS Lab</span><span>Medical Digital Twin</span></p> -->
   <p class="lede">
     任何高風險的 AI 系統，真正起決定作用的問題都出現在模型跑通之後：誰來負責，受影響的人應當得到甚麼，誰有權推翻它。我在這些問題最尖銳的地方工作，也就是醫療 AI；在這裏，一個沒有治理的輸出會直接到達病人。我構建這樣的系統，也在它們到達病人之前構建它們需要的治理：一個人做通常要兩個人做的事。我構建的，是臨床、倫理和法務團隊共同治理時需要的連接組織，也就是多數項目投入不足的那層共用支架。具體來說，就是醫院、監管機構或法務團隊能據以行動的可執行治理框架、審計證據、問責結構和監管風險語言；我也把治理目標翻譯回團隊可以照着構建的需求。
   </p>
@@ -45,7 +45,7 @@ description: "Xiaoyan (Candice) Qian：高風險 AI 治理與 AI 系統構建。
 
 ## 我是誰 {#who-i-am}
 
-我是從構建者這一側走進治理的：在 HKU-Avnet Joint AI Laboratory，我構建一個面向病人的醫療數字孿生，同時治理它可以對外聲稱甚麼、出了問題由誰負責。我為它構建的證據，我稱之為 behavioural assurance（行為保證）：證明系統是否守在聲明的邊界之內、是否正確地拒答和升級，以及事後能否重放。<a href="{{ '/zh-hant/about/' | relative_url }}">更多關於我的路徑 →</a>
+我是從構建者這一側走進治理的：在 EMUS Lab，我構建一個面向病人的醫療數字孿生，同時治理它可以對外聲稱甚麼、出了問題由誰負責。我為它構建的證據，我稱之為 behavioural assurance（行為保證）：證明系統是否守在聲明的邊界之內、是否正確地拒答和升級，以及事後能否重放。<a href="{{ '/zh-hant/about/' | relative_url }}">更多關於我的路徑 →</a>
 
 ## 從這裏開始 {#start-here}
 
