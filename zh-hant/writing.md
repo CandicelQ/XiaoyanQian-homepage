@@ -55,6 +55,10 @@ permalink: /zh-hant/writing/
 
 <p class="muted">這條以我為第一作者的三維感知與自動標註研究，支撐着醫療數字孿生的表徵層和可視化層。完整列表見 <a href="https://scholar.google.com/citations?user=XNdT5EMAAAAJ">Google Scholar</a>。</p>
 
+## 會議報告 {#conference-presentations}
+
+- **Xiaoyan Qian**, David Ka Ki Wong. What fingerstick testing misses between clinic visits: simulating self-monitoring schedules on continuous glucose data in type 2 diabetes. <em>WONCA Asia Pacific Regional Conference 2027</em>，香港，2027 年 4 月 22 日至 25 日。已獲接納為口頭報告。
+
 ## 治理短文 {#shorter-governance-writing}
 
 我發表簡短的[治理筆記]({{ '/zh-hant/notes/' | relative_url }})，每篇只拿一個技術問題，把它翻譯成治理語言：風險是甚麼，誰來負責，實際要怎樣部署。新筆記會定期加入，其中有幾篇拿 AI 領域的最新進展，放到治理的視角下來讀。

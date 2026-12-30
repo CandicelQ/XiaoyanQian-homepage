@@ -57,6 +57,10 @@ The end state this program works toward is a prospectively evaluated, clinically
 
 <p class="muted">This first-author line of work on 3D perception and automatic annotation underpins the representation and visualization layers of the medical digital twin. Full list on <a href="https://scholar.google.com/citations?user=XNdT5EMAAAAJ">Google Scholar</a>.</p>
 
+## Conference presentations
+
+- **Xiaoyan Qian**, David Ka Ki Wong. What fingerstick testing misses between clinic visits: simulating self-monitoring schedules on continuous glucose data in type 2 diabetes. <em>WONCA Asia Pacific Regional Conference 2027</em>, Hong Kong, 22-25 April 2027. Accepted for oral presentation.
+
 ## Shorter governance writing
 
 I publish short [governance notes]({{ '/notes/' | relative_url }}) that take one technical question at a time and translate it into governance language: what the risk is, who is accountable, and how it would actually be deployed. New notes are added regularly, several taking a current development in AI and reading it through a governance lens.
